@@ -29,3 +29,7 @@ pnpm build
 首版包含单个可重复游玩的关卡。核心系统包括确定性的横版移动与跳跃、平台顶部碰撞、星星收集、橡果怪踩踏、三点体力、检查点式受伤重置、终点判定、暂停、重新开始、手机触控和键盘控制。关卡与实现说明分别记录在 `PLAN.md`、`STRUCTURE.md`、`ASSETS.md` 和 `MEMORY.md` 中。
 
 > 本项目使用原创角色、美术、名称与关卡元素；它借鉴横版平台跳跃的通用玩法语言，但不使用任何既有游戏的角色、素材或关卡。
+
+## 在线试玩
+
+每次推送到 `main` 分支时，GitHub Actions 会自动构建并发布到 GitHub Pages。发布完成后，请通过：`https://zxmstar.github.io/cartoon-platformer/` 打开游戏。

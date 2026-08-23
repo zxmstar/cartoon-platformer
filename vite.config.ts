@@ -206,6 +206,8 @@ function vitePluginStorageProxy(): Plugin {
 const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
 
 export default defineConfig({
+  // GitHub Pages 将网站托管在仓库子路径下；本地与 Manus 预览仍使用根路径。
+  base: process.env.GITHUB_ACTIONS ? "/cartoon-platformer/" : "/",
   plugins,
   resolve: {
     alias: {
